@@ -1,0 +1,11 @@
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Foukeng\Foukeng\bin\Debug\Foukeng.exe.config
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Foukeng\Foukeng\bin\Debug\Foukeng.exe
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Foukeng\Foukeng\bin\Debug\Foukeng.pdb
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Foukeng\Foukeng\bin\Debug\Foukeng.xml
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Foukeng\Foukeng\obj\Debug\Foukeng.vbprojResolveAssemblyReference.cache
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Foukeng\Foukeng\obj\Debug\Foukeng.Form1.resources
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Foukeng\Foukeng\obj\Debug\Foukeng.Resources.resources
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Foukeng\Foukeng\obj\Debug\Foukeng.vbproj.GenerateResource.Cache
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Foukeng\Foukeng\obj\Debug\Foukeng.exe
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Foukeng\Foukeng\obj\Debug\Foukeng.xml
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Foukeng\Foukeng\obj\Debug\Foukeng.pdb
